@@ -1,0 +1,7 @@
+echo "# Project-RXF." >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/noguezmiguel30-png/Project-RXF..git
+git push -u origin main
